@@ -1,227 +1,71 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="en-AU">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Beardy Dev Adventures | XR Builds, Devlogs & Experiments</title>
-
-    <!-- SEO Meta -->
-    <meta name="description" content="Beardy Dev Adventures is an XR maker lab for weird VR, mixed reality, AI and game development experiments built in public by Matthew Aisthorpe.">
-    <meta name="keywords" content="Beardy Dev Adventures, XR, VR, mixed reality, Meta Quest, Unity, game dev, devlogs, indie dev, AI experiments">
-    <meta name="author" content="Beardy Dev Adventures">
-    <meta name="theme-color" content="#050816" />
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="Beardy Dev Adventures | XR Builds, Devlogs & Experiments" />
-    <meta property="og:description" content="Weird XR builds, devlogs and interactive experiments from an Aussie maker lab." />
-    <meta property="og:image" content="https://beardydevadventures.github.io/pixel-character.png" />
-    <meta property="og:url" content="https://beardydevadventures.github.io/" />
-    <meta property="og:type" content="website" />
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Beardy Dev Adventures | XR Builds, Devlogs & Experiments" />
-    <meta name="twitter:description" content="Weird XR builds, devlogs and interactive experiments from an Aussie maker lab." />
-    <meta name="twitter:url" content="https://beardydevadventures.github.io/" />
-    <meta name="twitter:image" content="https://beardydevadventures.github.io/pixel-character.png" />
-
-    <link rel="icon" href="/favicon.ico" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="video-overrides.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#151814">
+<title>Beardy Dev Adventures | Games, devlogs and XR</title>
+<meta name="description" content="I’m Matt. I make games, mess around with XR and share what I’m building. Start with Sunday Drive, a hand-tracked VR driving game.">
+<link rel="canonical" href="https://beardydevadventures.github.io/">
+<link rel="icon" href="favicon.ico">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Beardy Dev Adventures">
+<meta property="og:description" content="Games, devlogs and XR experiments from Matt Aisthorpe.">
+<meta property="og:url" content="https://beardydevadventures.github.io/">
+<meta property="og:image" content="https://beardydevadventures.github.io/beardy-avatar.png">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="home.css">
 </head>
-
 <body>
-    <div class="background-grid" aria-hidden="true"></div>
-    <div class="orb orb-cyan" aria-hidden="true"></div>
-    <div class="orb orb-purple" aria-hidden="true"></div>
-
-    <header class="site-header">
-        <a class="brand" href="#top" aria-label="Beardy Dev Adventures home">
-            <img class="brand-mark" src="pixel-character.png" alt="" aria-hidden="true">
-            <span>Beardy Dev Adventures</span>
-        </a>
-        <nav class="site-nav" aria-label="Primary navigation">
-            <a href="#builds">XR Builds</a>
-            <a href="#devlogs">Devlogs</a>
-            <a href="#experiments">Experiments</a>
-            <a href="#about">About</a>
-        </nav>
-        <button class="theme-toggle" type="button" aria-label="Toggle theme">🌙</button>
-    </header>
-
-    <main id="top">
-        <section class="hero section-shell">
-            <div class="hero-copy">
-                <div class="eyebrow"><span class="status-dot"></span> XR Lab Online</div>
-                <h1>Building weird XR experiments in public.</h1>
-                <p class="hero-intro">Quest prototypes, mixed reality tests, game devlogs, AI tools and the occasional chaotic side quest.</p>
-                <div class="hero-actions" aria-label="Primary links">
-                    <a class="button button-primary" href="https://www.youtube.com/@beardydevadventures" target="_blank" rel="noopener noreferrer">Watch the devlogs</a>
-                    <a class="button button-secondary" href="#builds">Explore XR builds</a>
-                </div>
-                <div class="badge-row" aria-label="Focus areas">
-                    <span class="badge">Meta Quest</span>
-                    <span class="badge">Mixed Reality</span>
-                    <span class="badge">Unity</span>
-                    <span class="badge">WebXR</span>
-                    <span class="badge">AI</span>
-                </div>
-            </div>
-
-            <aside class="hero-panel" aria-label="Beardy Dev lab card">
-                <div class="avatar-hologram">
-                    <span class="scan-ring scan-ring-one"></span>
-                    <span class="scan-ring scan-ring-two"></span>
-                    <img src="pixel-character.png" alt="Beardy Dev pixel character" class="pixel-character">
-                </div>
-                <div class="console-card">
-                    <p class="console-label">Current mode</p>
-                    <h2>XR Maker Lab</h2>
-                    <p>Prototype. Break things. Learn. Ship the next odd idea.</p>
-                </div>
-            </aside>
-        </section>
-
-        <section class="section-shell" id="builds">
-            <div class="section-heading">
-                <p class="eyebrow">Popular videos</p>
-                <h2>Most-watched builds, tests and odd experiments.</h2>
-                <p>A few of the videos people keep coming back to on the Beardy Dev Adventures channel.</p>
-            </div>
-
-            <div class="card-grid feature-grid popular-video-grid">
-                <article class="project-card video-card">
-                    <a class="project-media" href="https://youtu.be/Zt4HSrWlxUg" target="_blank" rel="noopener noreferrer" aria-label="Watch popular Beardy Dev Adventures video on YouTube">
-                        <img src="https://i.ytimg.com/vi/Zt4HSrWlxUg/mqdefault.jpg" alt="Beardy Dev Adventures popular video thumbnail" loading="lazy">
-                        <span class="play-chip">Watch</span>
-                    </a>
-                    <div class="card-topline">
-                        <span class="badge badge-hot">Popular</span>
-                        <span class="badge">YouTube</span>
-                    </div>
-                    <h3>Channel favourite</h3>
-                    <p>One of the most-watched Beardy Dev Adventures videos, pulled forward so new visitors can jump into the stuff people actually watch.</p>
-                    <a href="https://youtu.be/Zt4HSrWlxUg" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
-                </article>
-
-                <article class="project-card video-card">
-                    <a class="project-media" href="https://youtu.be/m11lCPuL04c" target="_blank" rel="noopener noreferrer" aria-label="Watch popular Beardy Dev Adventures video on YouTube">
-                        <img src="https://i.ytimg.com/vi/m11lCPuL04c/mqdefault.jpg" alt="Beardy Dev Adventures popular video thumbnail" loading="lazy">
-                        <span class="play-chip">Watch</span>
-                    </a>
-                    <div class="card-topline">
-                        <span class="badge badge-hot">Popular</span>
-                        <span class="badge">Devlog</span>
-                    </div>
-                    <h3>Viewer pick</h3>
-                    <p>A popular channel video for the people who want the experiments, rough edges and build notes rather than a polished portfolio page.</p>
-                    <a href="https://youtu.be/m11lCPuL04c" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
-                </article>
-
-                <article class="project-card video-card">
-                    <a class="project-media" href="https://youtu.be/CMGChnwfKC0" target="_blank" rel="noopener noreferrer" aria-label="Watch popular Beardy Dev Adventures video on YouTube">
-                        <img src="https://i.ytimg.com/vi/CMGChnwfKC0/mqdefault.jpg" alt="Beardy Dev Adventures popular video thumbnail" loading="lazy">
-                        <span class="play-chip">Watch</span>
-                    </a>
-                    <div class="card-topline">
-                        <span class="badge badge-hot">Popular</span>
-                        <span class="badge">Experiment</span>
-                    </div>
-                    <h3>Most-viewed experiment</h3>
-                    <p>Another highly watched Beardy Dev Adventures upload, keeping the homepage tied to the channel instead of only showing studio projects.</p>
-                    <a href="https://youtu.be/CMGChnwfKC0" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
-                </article>
-            </div>
-        </section>
-
-        <section class="section-shell split-section" id="devlogs">
-            <div class="section-heading compact-heading">
-                <p class="eyebrow">Concept to Competition</p>
-                <h2>Follow the series from first idea to competition build.</h2>
-                <p>A focused build-in-public series covering the decisions, rough edges, prototype work and lessons from taking an XR idea toward a competition-ready project.</p>
-            </div>
-            <div class="devlog-panel series-panel">
-                <a class="video-thumbnail series-thumbnail" href="https://www.youtube.com/playlist?list=PLRum7cb5SxKdw-Exfocqc7qgdvRwci0xm" target="_blank" rel="noopener noreferrer" aria-label="Open the Concept to Competition playlist on YouTube">
-                    <span class="series-label">Playlist</span>
-                    <strong>Concept to Competition</strong>
-                    <span class="play-icon">▶</span>
-                </a>
-                <div>
-                    <h3>Watch the build unfold</h3>
-                    <p>Instead of a generic devlog feed, this section points to the series: the planning, testing, trade-offs and iteration behind moving an idea toward something worth showing.</p>
-                    <a class="button button-primary" href="https://www.youtube.com/playlist?list=PLRum7cb5SxKdw-Exfocqc7qgdvRwci0xm" target="_blank" rel="noopener noreferrer">Open playlist</a>
-                </div>
-            </div>
-        </section>
-
-        <section class="section-shell" id="experiments">
-            <div class="section-heading">
-                <p class="eyebrow">Experiment wall</p>
-                <h2>Small tests that might become bigger things.</h2>
-            </div>
-            <div class="experiment-wall">
-                <span>Hand tracking</span>
-                <span>AI tools</span>
-                <span>Voxel art</span>
-                <span>Quest builds</span>
-                <span>WebXR</span>
-                <span>Unity prototypes</span>
-                <span>Mixed reality UI</span>
-                <span>Game jams</span>
-                <span>Spatial interaction</span>
-                <span>Weird web things</span>
-            </div>
-        </section>
-
-        <section class="section-shell about-section" id="about">
-            <div>
-                <p class="eyebrow">About the builder</p>
-                <h2>Hey, I’m Matt.</h2>
-                <p>Beardy Dev Adventures is where I experiment, break things, learn in public and turn odd ideas into interactive prototypes. It is the playful side of my XR, AI and game development work.</p>
-            </div>
-            <div class="link-stack" aria-label="Profile links">
-                <a href="https://matthewaisthorpe.com.au/" target="_blank" rel="noopener noreferrer">Matthew Aisthorpe</a>
-                <a href="https://www.fovrinteractive.net/" target="_blank" rel="noopener noreferrer">FoVR Interactive</a>
-                <a href="https://github.com/beardydevadventures" target="_blank" rel="noopener noreferrer">GitHub</a>
-                <a href="https://x.com/beardydevadv" target="_blank" rel="noopener noreferrer">X / Twitter</a>
-                <a href="mailto:beardydevadventures@gmail.com">Contact</a>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <p>© <span id="year"></span> Beardy Dev Adventures. Weird XR builds, devlogs and interactive experiments.</p>
-        <div class="footer-links">
-            <a href="https://www.youtube.com/@beardydevadventures" target="_blank" rel="noopener noreferrer">YouTube</a>
-            <a href="https://www.buymeacoffee.com/beardydev" target="_blank" rel="noopener noreferrer">Buy Me a Beer</a>
-            <a href="mailto:beardydevadventures@gmail.com">Email</a>
-        </div>
-    </footer>
-
-    <script>
-        const body = document.body;
-        const themeToggle = document.querySelector('.theme-toggle');
-        const savedTheme = localStorage.getItem('beardy-theme');
-        const prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
-
-        if (savedTheme === 'light' || (!savedTheme && prefersLight)) {
-            body.classList.add('light-theme');
-            themeToggle.textContent = '☀️';
-        }
-
-        themeToggle.addEventListener('click', function () {
-            body.classList.toggle('light-theme');
-            const isLight = body.classList.contains('light-theme');
-            this.textContent = isLight ? '☀️' : '🌙';
-            localStorage.setItem('beardy-theme', isLight ? 'light' : 'dark');
-        });
-
-        document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
+<a class="skip" href="#top">Skip to content</a>
+<header class="shell header">
+  <a class="brand" href="#top"><img src="beardy-mark.svg" alt="" width="40" height="40"> Beardy Dev Adventures</a>
+  <nav aria-label="Main"><a href="#builds">Builds</a><a href="#devlogs">Devlogs</a><a href="#about">About</a></nav>
+</header>
+<main class="shell" id="top">
+  <section class="lead" aria-labelledby="sunday">
+    <div class="lead-copy">
+      <p class="label">Featured build <span aria-hidden="true">/</span> Meta Quest</p>
+      <h1 id="sunday">Sunday<br> Drive<span>.</span></h1>
+      <p class="lede">Can you drive a car in VR without picking up a controller?</p>
+      <p>Steer with one hand and lift your index finger on the other to accelerate. Here’s what it looks like on Quest.</p>
+      <a class="button" href="https://youtu.be/9mP6t60yU38">Watch the drive</a>
+    </div>
+    <a class="feature-media" href="https://youtu.be/9mP6t60yU38" aria-label="Watch Sunday Drive on YouTube">
+      <img src="sunday-drive.jpg" alt="View over the steering wheel towards a sunlit road in Sunday Drive" width="480" height="270" fetchpriority="high">
+      <span class="play" aria-hidden="true">▶</span>
+      <span class="media-caption" aria-hidden="true">SUNDAY DRIVE · HEADSET FOOTAGE</span>
+    </a>
+  </section>
+  <section class="work" id="builds" aria-labelledby="work">
+    <div class="section-name"><h2 id="work">On the workbench</h2><p>What I’m making and where to find it.</p></div>
+    <div class="projects">
+      <article class="card weeds">
+        <p class="label">In development <span aria-hidden="true">/</span> PC</p>
+        <h3>One Million Weeds</h3>
+        <p>Start out pulling weeds by hand. Get a goat to help and see how far you can take it.</p>
+      </article>
+      <article class="card series" id="devlogs">
+        <p class="label">Devlog series <span aria-hidden="true">/</span> YouTube</p>
+        <h3>Concept to Competition</h3>
+        <p>Follow an XR project from the first idea to a competition build.</p>
+        <a href="https://www.youtube.com/playlist?list=PLRum7cb5SxKdw-Exfocqc7qgdvRwci0xm">Watch the series</a>
+      </article>
+      <article class="card experiments" id="experiments">
+        <p class="label">Playable builds <span aria-hidden="true">/</span> itch.io</p>
+        <h3>Jams and prototypes</h3>
+        <p>Try Grave Mistake in your browser or have a look at the other early builds.</p>
+        <a href="https://beardydevadventures.itch.io/">Browse the builds</a>
+      </article>
+    </div>
+  </section>
+  <section class="about" id="about" aria-labelledby="matt">
+    <img src="beardy-mark.svg" alt="" width="76" height="76" loading="lazy">
+    <div><h2 id="matt">Hey, I’m Matt.</h2><p>I make games, mess around with XR and share what I’m building.</p>
+      <ul class="links"><li><a href="https://www.youtube.com/@beardydevadventures">YouTube</a></li><li><a href="https://x.com/beardydevadv">X</a></li><li><a href="https://matthewaisthorpe.com.au/">My portfolio</a></li></ul>
+    </div>
+  </section>
+</main>
+<footer class="shell footer"><span>Beardy Dev Adventures</span><ul class="links"><li><a href="https://fovrinteractive.net/">FoVR Interactive</a></li><li><a href="https://github.com/beardydevadventures">GitHub</a></li><li><a href="https://www.buymeacoffee.com/beardydev">Buy me a beer</a></li><li><a href="mailto:beardydevadventures@gmail.com">Email</a></li></ul></footer>
 </body>
-
 </html>
